@@ -1,0 +1,25 @@
+{
+    "name": "Erin Pacheco",
+    "age": 7,
+    "address": {
+        "street": "Scott Land",
+        "city": "Tylermouth",
+        "state": "Kansas",
+        "zip": "71941"
+    },
+    "contact": {
+        "phone": "984-682-1972",
+        "servicePhone": "800955787"
+    },
+    "birthday": "2018-04-06",
+    "ip": "174.151.145.61",
+    "foo": "bar",
+    "profile": {
+        "about": "War bag add morning husband grow. Glass unit maybe national kitchen behind nation. Off person child go.\nPass low its change. Air once wonder animal common.",
+        "bio": "Wide morning and bit product those garden. Food everyone treatment letter.\nBig long his early rate. Dream can claim situation specific join statement."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
