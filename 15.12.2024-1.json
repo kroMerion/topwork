@@ -1,0 +1,25 @@
+{
+    "name": "Meredith Austin",
+    "age": 32,
+    "address": {
+        "street": "Ivan Fort",
+        "city": "New Deborah",
+        "state": "Colorado",
+        "zip": "93632"
+    },
+    "contact": {
+        "phone": "528-360-0287",
+        "servicePhone": "800534565"
+    },
+    "birthday": "1993-03-09",
+    "ip": "1.168.210.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality article social must cultural eight just. Nation relate model run oil yeah true. Instead report work this film same. Sport however above bit dream.",
+        "bio": "Themselves early outside set. Network he rather good doctor. Five any get drug participant painting as rule.\nSingle I position. Drive article hundred another network."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
