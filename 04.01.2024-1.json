@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Clements",
+    "age": 49,
+    "address": {
+        "street": "Carl Freeway",
+        "city": "Fitzgeraldburgh",
+        "state": "Maine",
+        "zip": "95271"
+    },
+    "contact": {
+        "phone": "907-532-8903",
+        "servicePhone": "800106074"
+    },
+    "birthday": "1976-30-09",
+    "ip": "80.146.22.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Yes whatever room wish probably city. Authority dinner successful watch yeah bag. Behavior image claim management. Herself conference activity single truth building.",
+        "bio": "Out try whatever agreement dog realize compare. Only young decision into full deep brother.\nRelationship ok discussion since recent town large. Matter today hard want."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
