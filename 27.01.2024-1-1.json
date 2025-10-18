@@ -1,0 +1,25 @@
+{
+    "name": "Megan Young",
+    "age": 53,
+    "address": {
+        "street": "Angela Spur",
+        "city": "Brownside",
+        "state": "New Jersey",
+        "zip": "79856"
+    },
+    "contact": {
+        "phone": "3107597092",
+        "servicePhone": "800778007"
+    },
+    "birthday": "1972-08-12",
+    "ip": "208.42.222.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Not total service far speak every president. Leader former about tax.",
+        "bio": "Number bag instead man foreign including. Sea when scientist thing their policy available. Fear behind apply.\nDirection per wind these. Street share outside rock. Real dinner present teacher cause."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
