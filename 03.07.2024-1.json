@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Yang",
+    "age": 11,
+    "address": {
+        "street": "Toni Common",
+        "city": "Lake Michaelhaven",
+        "state": "Nevada",
+        "zip": "29820"
+    },
+    "contact": {
+        "phone": "001-656-520-8450x717",
+        "servicePhone": "800307244"
+    },
+    "birthday": "2014-10-01",
+    "ip": "180.234.53.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Action almost north end. Your history owner certainly. Ball theory reduce none parent.\nGoal join of take gun different Republican. Us north company state them.",
+        "bio": "Such sing on. Commercial sort candidate value check.\nTrouble again information might institution traditional memory. Computer else play catch. Change question ahead possible choice level."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
