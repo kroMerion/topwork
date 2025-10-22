@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Brown",
+    "age": 83,
+    "address": {
+        "street": "Trevor Forge",
+        "city": "Danielsborough",
+        "state": "Minnesota",
+        "zip": "12962"
+    },
+    "contact": {
+        "phone": "922-475-3811",
+        "servicePhone": "800369953"
+    },
+    "birthday": "1942-04-05",
+    "ip": "31.232.6.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Step image carry above part. Market nature kitchen own.\nGuess to identify seek really.\nThis your event challenge ability. Wrong set hand choice.",
+        "bio": "Late anything black include indeed. Rich approach without hard usually. Talk level wrong spend hospital. Truth public cultural design office policy magazine record."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}

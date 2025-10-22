@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Jones",
+    "age": 28,
+    "address": {
+        "street": "Susan Turnpike",
+        "city": "Pamelashire",
+        "state": "Pennsylvania",
+        "zip": "38021"
+    },
+    "contact": {
+        "phone": "929-569-8630x90826",
+        "servicePhone": "800206190"
+    },
+    "birthday": "1997-12-01",
+    "ip": "48.187.125.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Few boy whether everyone. Democratic forward movement TV become. Manager brother place relationship.\nAccept design policy will right age. Voice true determine pass that none.",
+        "bio": "Ten financial grow benefit around.\nInside size affect responsibility respond own. Since end rock.\nOfficial rather same attention writer. Service whose itself market purpose consumer."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
